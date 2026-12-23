@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Betsy%20George&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Senior%20ML%20%2F%20Generative%20AI%20Engineer%20%7C%20RAG%20%7C%20LLMs%20%7C%20MLOps%20%7C%20UAE&descAlignY=62&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Betsy%20George&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Senior%20AI%20Engineer%20%7C%20Generative%20AI%20%7C%20AI%20Agents%20%7C%20RAG%20%7C%20MLOps&descAlignY=62&descSize=16" />
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Senior+ML+%2F+Generative+AI+Engineer+%F0%9F%A4%96;RAG+Systems+%7C+LLM+Fine-Tuning+%7C+MLOps+%E2%9A%99%EF%B8%8F;LangChain+%7C+PyTorch+%7C+FastAPI+%7C+AWS+%2F+Azure+%E2%98%81%EF%B8%8F;Building+Production-Grade+AI+for+the+UAE+%F0%9F%87%A6%F0%9F%87%AA"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Senior+ML+%2F+Generative+AI+Engineer+%F0%9F%A4%96;RAG+Systems+%7C+LLM+Fine-Tuning+%7C+MLOps+%E2%9A%99%EF%B8%8F;LangChain+%7C+PyTorch+%7C+FastAPI+%7C+AWS+%2F+Azure+%E2%98%81%EF%B8%8F;Building+Production-Grade+AI+for+the+UAE+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Senior+AI+Engineer+%F0%9F%A4%96;Enterprise+RAG+%7C+Multi-Agent+Systems+%7C+MCP;LangGraph+%7C+PyTorch+%7C+FastAPI+%7C+Azure+%2F+AWS+%E2%98%81%EF%B8%8F;Building+Production-Grade+AI+in+the+UAE+%F0%9F%87%A6%F0%9F%87%AA" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,157 +12,162 @@
   <a href="https://sites.google.com/view/betsygeorge/home"><img src="https://img.shields.io/badge/Portfolio-Visit%20Site-38BDAE?style=flat-square&logo=googlechrome&logoColor=white" /></a>
   <a href="mailto:betsygeorge1993@gmail.com"><img src="https://img.shields.io/badge/Email-betsygeorge1993%40gmail.com-BF91F3?style=flat-square&logo=gmail&logoColor=white" /></a>
   <img src="https://img.shields.io/badge/Location-Dubai%2C%20UAE-FF6B6B?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Availability-Immediate-4CAF50?style=flat-square" />
 </p>
 
 ---
 
 ## 🧠 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+Senior AI / Machine Learning Engineer with **5+ years building production Generative AI, enterprise RAG and agentic AI systems**, plus **3.5 years of ML research** before that. I build end-to-end AI applications with Python, FastAPI, LangChain, LangGraph, Azure OpenAI and Azure AI Search, from architecture through to CI/CD and production monitoring on Azure and AWS.
 
 ```python
 class BetsyGeorge:
     def __init__(self):
         self.name        = "Betsy George"
         self.location    = "Dubai, UAE 🇦🇪"
+        self.role        = "Senior AI Engineer"
         self.degree      = "M.Tech — Wireless Networks & Applications"
-        self.experience  = "5+ years in ML / Generative AI"
-        self.stack       = [
-            "Python", "PyTorch", "TensorFlow",
-            "LangChain", "FastAPI", "FAISS",
-            "AWS", "Azure", "Docker", "HuggingFace"
-        ]
         self.specialisms = [
-            "RAG Systems & Vector Search",
-            "LLM Fine-Tuning (LoRA / qLoRA)",
+            "Enterprise RAG & Vector Search",
+            "Multi-Agent Systems & MCP",
+            "LLM Fine-Tuning (LoRA / QLoRA)",
             "MLOps & Production Inference",
             "NLP · Computer Vision · Speech AI"
         ]
-        self.currently_learning = [
-            "Advanced Agentic RAG Architectures",
-            "Multimodal LLMs",
-            "Arabic NLP for UAE market"
-        ]
-        self.fun_fact   = "Achieved 100% accuracy in Speech Emotion Recognition 🎙️"
 
     def motto(self):
         return "Ship models that matter — from notebook to production inference."
 ```
 
-<br clear="right"/>
-
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**Generative AI & Agents**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LlamaIndex](https://img.shields.io/badge/LlamaIndex-BF91F3?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-70A5FD?style=flat-square)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![vLLM](https://img.shields.io/badge/vLLM-38BDAE?style=flat-square)
 
-**ML / AI Frameworks**
+**LLMs:** Azure OpenAI · GPT-4 · Anthropic Claude · Llama · Mistral · Falcon · Jais
+
+**Vector Search**
+
+![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-70A5FD?style=flat-square&logo=meta&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-BF91F3?style=flat-square)
+![Weaviate](https://img.shields.io/badge/Weaviate-4CAF50?style=flat-square)
+
+**ML / Deep Learning**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square)
 
-**Backend & APIs**
+**Cloud**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-0052CC?style=flat-square&logo=postman&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Vector Stores & Search**
-
-![FAISS](https://img.shields.io/badge/FAISS-70A5FD?style=flat-square&logo=meta&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-BF91F3?style=flat-square&logo=databricks&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+
+Azure OpenAI · AI Search · Machine Learning · AI Foundry · Functions · Container Apps · API Management · Key Vault · Blob Storage · Cosmos DB · Azure DevOps · AWS EC2 · Bedrock · S3
+
+**MLOps & DevOps**
+
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-38BDAE?style=flat-square&logo=githubactions&logoColor=white)
-![ClearML](https://img.shields.io/badge/ClearML-EE4C2C?style=flat-square&logo=clearml&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
 
-**Data & Analysis**
+**Backend & Data**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github-readme-stats.vercel.app/api?username=BetsyGeorge3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=BetsyGeorge3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
-  </a>
-  <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=BetsyGeorge3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10&hide=Jupyter%20Notebook">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetsyGeorge3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10&hide=Jupyter%20Notebook" />
-  </a>
-</div>
+**Security & Governance:** JWT · RBAC · Secrets Management · Audit Logging · Guardrails · Responsible AI · Data Privacy
 
 ---
 
-## 🔥 Streak Stats
+## 🚀 Featured Projects
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=BetsyGeorge3&theme=tokyonightduo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" />
-</div>
+### 🧭 Enterprise AI Knowledge & Operations Copilot
+*Production multi-agent RAG platform*
 
----
+- LangGraph supervisor routing requests across RAG, text-to-SQL, maintenance, report-generation and email agents
+- Hybrid retrieval and reranking with grounded, cited answers
+- **RAGAS:** Faithfulness 0.93 · Context Precision 0.92 · Answer Relevancy 0.87 · Context Recall 0.86
+- LoRA fine-tuned models served with vLLM; MCP servers with authentication and human approval
+- Evaluation-gated CI/CD, AKS autoscaling, Prometheus and Grafana observability
 
-## 📈 Activity Graph
+`LangGraph` `MCP` `FastAPI` `React` `vLLM` `Azure AI Search` `MLflow` `AKS` `Terraform`
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BetsyGeorge3&theme=tokyonight&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
-</div>
+### ⚙️ Intelligent Asset Health Monitor
+*Agentic AI for predictive maintenance in steel manufacturing*
 
----
+- BiLSTM anomaly detection across 8 assets: **0.94 F1**, ~2 s from detection to alert
+- ReAct agent (LangChain + Claude) coordinating four FastAPI MCP tools
+- Secure Azure RAG that grounds recommendations in technical documentation
+- **35% reduction in equipment downtime** (before/after deployment comparison)
 
-## 🏆 Trophy Wall
+`Azure OpenAI` `Azure AI Search` `Azure ML` `Functions` `APIM` `Key Vault` `MCP`
 
-<div align="center">
+### 📄 AI Document Assistant
+*LLM + RAG system on AWS*
 
-![AUC 0.99](https://img.shields.io/badge/%F0%9F%8F%85%20AUC%200.99-Healthcare%20AI-70A5FD?style=for-the-badge)
-![Speech 100%](https://img.shields.io/badge/%F0%9F%8E%99%EF%B8%8F%20100%25%20Accuracy-Speech%20Emotion%20AI-BF91F3?style=for-the-badge)
-![35% Downtime](https://img.shields.io/badge/%E2%9A%99%EF%B8%8F%2035%25%20Downtime%20Cut-IoT%20ML%20Platform-38BDAE?style=for-the-badge)
-![50K NLP](https://img.shields.io/badge/%F0%9F%93%8A%2050K%2B%20Reviews-NLP%20Pipeline-FF6B6B?style=for-the-badge)
-![2 Papers](https://img.shields.io/badge/%F0%9F%93%84%202%20Research%20Papers-Published-FFD700?style=for-the-badge&labelColor=0d1117)
-![96% Cancer](https://img.shields.io/badge/%F0%9F%94%AC%2096%25%20Accuracy-Cancer%20Detection-4CAF50?style=for-the-badge)
-![2.5% WER](https://img.shields.io/badge/%F0%9F%8E%A4%202.5%25%20WER-Voice%20Cloning-FF9800?style=for-the-badge)
+- Contextual Q&A over PDFs with adaptive chunking, multi-stage retrieval and re-ranking
+- LoRA domain adaptation; Dockerised FastAPI backend on AWS EC2 GPU
 
-</div>
+`LangChain` `FAISS` `Chroma` `PostgreSQL` `Docker` `AWS EC2` `Ragas`
+
+### 🎙️ Multilingual Real-Time Voice AI Support Agent
+
+- End-to-end voice conversations: speech-to-text, LLM and text-to-speech over WebSockets with VAD
+- RAG and tool calling for order-status checks and support-ticket creation
+- Session history with Redis and PostgreSQL
+
+`Python` `FastAPI` `ASR` `TTS` `WebSockets` `Docker`
+
+### 🚘 Vehicle Number Plate Detection & Recognition
+
+- YOLO plate detection and OCR, with image preprocessing and text validation
+- Evaluated with precision, recall, mAP and OCR accuracy
+
+`YOLO` `OpenCV` `OCR` `TensorRT`
+
+### 🧪 More Projects
+
+Kidney Disease Identification (DICOM CNN) · Breast Cancer Detection (mammogram CNN) · Stock Market Prediction (LSTM) · ECG Classification
 
 ---
 
 ## 💼 Work Experience
 
 <details>
-<summary><strong>Data Hub Technologies Pvt Ltd</strong> &nbsp;|&nbsp; Senior ML / AI Engineer &nbsp;|&nbsp; Jan 2021 – Present &nbsp;|&nbsp; Kochi, India</summary>
+<summary><strong>Data Hub Technologies Pvt Ltd</strong> &nbsp;|&nbsp; Senior ML / AI Engineer &nbsp;|&nbsp; Jan 2021 – Apr 2026 &nbsp;|&nbsp; Kochi, India</summary>
 
 <br/>
 
-> ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-> ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-> ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-> ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-> ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-> ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-> ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-> ![FAISS](https://img.shields.io/badge/FAISS-70A5FD?style=flat-square&logo=meta&logoColor=white)
-
-- 🏗️ Architected and deployed **production RAG systems** using LangChain & LCEL — full pipeline from document ingestion, adaptive chunking, and FAISS/Chroma vector indexing to multi-stage contextual retrieval via FastAPI; applied **LoRA/qLoRA fine-tuning** for domain adaptation.
-- 📊 Engineered NLP pipelines processing **50,000+ customer reviews**, improving customer satisfaction insights by **20%** via embedding-based retrieval and sentiment classification.
-- ⚡ Productionised ML pipelines on AWS & Azure via CI/CD automation, reducing **deployment time by 25%** while maintaining high-availability inference services.
-- 🔧 Built IoT predictive maintenance platform integrating sensor telemetry with edge ML models, reducing **equipment downtime by 35%**; healthcare models for heart disease/diabetes achieving **AUC up to 0.99** and **95% precision**.
-- 🎙️ Led speech deep learning research achieving **2.5% word error rate** in voice cloning and **100% accuracy** in speech emotion recognition.
+- Designed and deployed enterprise RAG applications with LangChain, Azure OpenAI, Azure AI Search and FastAPI
+- Built LangGraph multi-agent workflows with a planner agent for retrieval, text-to-SQL, reporting and automation
+- Implemented MCP servers with bearer-token authentication and per-session usage controls
+- Fine-tuned LLMs with LoRA/QLoRA and built evaluation pipelines with RAGAS and MLflow
+- Cut deployment time by **25%** with evaluation-gated CI/CD; deployed on AKS with autoscaling and monitoring
+- Built NLP pipelines over **50,000+ customer reviews**, improving satisfaction insights by **20%**
+- Built an IoT predictive-maintenance platform that reduced equipment downtime by **35%**
 
 </details>
 
@@ -171,48 +176,25 @@ class BetsyGeorge:
 
 <br/>
 
-> ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-> ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-> ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-> ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-- 🏥 Developed **breast cancer detection** diagnostic models achieving **96% accuracy** using advanced deep learning architectures.
-- 🎤 Improved speech recognition accuracy from **75% → 85%** using DSP and deep learning signal processing pipelines.
-- 📉 Classified ECG signals using ML pipelines, **exceeding baseline by 7%** through structured experimentation.
-- 📝 Contributed to **2 published research papers**; awarded **Most Publications in Academic Year**.
+- Developed breast cancer detection models achieving **96% accuracy**
+- Improved speech recognition accuracy from **75% to 85%** with DSP and deep learning
+- Classified ECG signals, exceeding the baseline by **7%**
+- Contributed to **2 published research papers**; awarded **Most Publications in Academic Year**
 
 </details>
 
 ---
 
-## 🚀 Featured Projects
+## 🏆 Highlights
 
 <div align="center">
 
-| Project | Stack | Highlights |
-|:--------|:------|:-----------|
-| [**🤖 AI Document Assistant**](https://github.com/BetsyGeorge3) | Python · LangChain · LCEL · FAISS · Chroma · FastAPI · PostgreSQL · Docker · AWS EC2 · PyTorch · LoRA/qLoRA · Ragas | Production RAG platform for contextual Q&A from PDFs · Adaptive chunking + multi-stage re-ranking · Dockerised on AWS EC2 GPU · Automated test coverage & structured logging |
-| [**⚙️ IoT Predictive Maintenance**](https://github.com/BetsyGeorge3) | Python · PyTorch · Scikit-Learn · AWS · Docker · CI/CD · Edge Hardware · MLOps | Real-time sensor telemetry with ML anomaly detection on edge hardware · CI/CD model versioning · **35% reduction in equipment downtime** |
-
-</div>
-
----
-
-## 🏅 Achievements
-
-<div align="center">
-
-| 🏆 | Achievement |
-|:--:|:-----------|
-| 🧠 | **AUC 0.99 · 95% Precision** — Healthcare predictive models for heart disease & diabetes (PyTorch) |
-| 🎙️ | **100% Accuracy** — Speech emotion recognition; **2.5% WER** in voice cloning |
-| 🔬 | **96% Accuracy** — Breast cancer detection diagnostic model (deep learning) |
-| 📈 | **+7% over baseline** — ECG signal classification via structured ML experimentation |
-| 📢 | **20% improvement** in customer satisfaction insights via NLP on 50,000+ reviews |
-| ⚡ | **25% faster deployments** — CI/CD MLOps automation on AWS & Azure |
-| 🔧 | **35% downtime reduction** — IoT predictive maintenance edge ML platform |
-| 📝 | **Award: Most Publications in Academic Year** — Amrita Center for Wireless Networks |
-| 📄 | **2 Published Research Papers** — ML for intelligent systems & wireless networks |
+![Faithfulness](https://img.shields.io/badge/RAGAS%20Faithfulness-0.93-70A5FD?style=for-the-badge)
+![F1](https://img.shields.io/badge/Anomaly%20Detection%20F1-0.94-BF91F3?style=for-the-badge)
+![Downtime](https://img.shields.io/badge/Downtime%20Reduced-35%25-38BDAE?style=for-the-badge)
+![Deployment](https://img.shields.io/badge/Faster%20Deployments-25%25-FF9800?style=for-the-badge)
+![Cancer](https://img.shields.io/badge/Cancer%20Detection-96%25-4CAF50?style=for-the-badge)
+![Papers](https://img.shields.io/badge/Research%20Papers-2-FFD700?style=for-the-badge)
 
 </div>
 
@@ -220,40 +202,47 @@ class BetsyGeorge:
 
 ## 🎓 Education
 
-<div align="center">
-
-| Degree | Institution | Year | Award |
-|:-------|:------------|:----:|:------|
-| M.Tech — Wireless Networks & Applications | Amrita School of Engineering, India | 2017 | Most Publications in Academic Year |
-| B.Tech — Electronics & Communication Engineering | Visvesvaraya Institute of Technology, India | 2015 | — |
-
-</div>
-
----
+| Degree | Institution | Year |
+|:-------|:------------|:----:|
+| M.Tech — Wireless Networks & Applications (Dissertation: ML for Intelligent Systems) | Amrita School of Engineering, India | 2017 |
+| B.Tech — Electronics & Communication Engineering | Visvesvaraya Institute of Technology, India | 2015 |
 
 ## 📜 Certifications
 
-<div align="center">
-
-![DeepLearning.AI](https://img.shields.io/badge/Deep%20Learning%20Specialization-Coursera%20%2F%20DeepLearning.AI-0056D2?style=flat-square&logo=coursera&logoColor=white)
-![GenAI](https://img.shields.io/badge/Generative%20AI%20Certification-BF91F3?style=flat-square&logo=openai&logoColor=white)
-![Spark](https://img.shields.io/badge/ML%20with%20Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![IBM](https://img.shields.io/badge/IBM%20Data%20Scientist%20Professional-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![Google](https://img.shields.io/badge/Google%20Data%20Analytics%20Professional-4285F4?style=flat-square&logo=google&logoColor=white)
-
-</div>
+- Deep Learning Specialization (Coursera / DeepLearning.AI)
+- Generative AI Certification
+- ML with Apache Spark
+- IBM Data Scientist Professional
+- Google Data Analytics Professional
 
 ---
 
 ## 📚 Currently Learning
 
 ```
-Agentic RAG       -> Multi-agent orchestration, tool-calling, self-correcting retrieval loops
+Agentic RAG       -> Self-correcting retrieval loops
 Multimodal LLMs   -> Vision-language models, image + text pipelines
-Arabic NLP        -> Arabic tokenization, CAMeL, AraBERT for UAE market applications
-LLM Evaluation    -> Ragas, ARES, TruLens for production RAG quality measurement
-Inference Optim.  -> vLLM, TensorRT-LLM, quantisation for low-latency serving
+Arabic NLP        -> Arabic tokenization, CAMeL, AraBERT
+LLM Evaluation    -> ARES, TruLens
+Inference Optim.  -> TensorRT-LLM, quantisation for low-latency serving
 ```
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=BetsyGeorge3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BetsyGeorge3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10&hide=Jupyter%20Notebook" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=BetsyGeorge3&theme=tokyonightduo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BetsyGeorge3&theme=tokyonight&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" />
+</div>
 
 ---
 
